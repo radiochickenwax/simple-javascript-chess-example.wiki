@@ -1,0 +1,3 @@
+Welcome to the simple-javascript-chess-example wiki!
+
+uhhhh....
